@@ -1,4 +1,4 @@
-Welcome to the CPSC-544 wiki!
+Welcome to the CPSC-544: Advanced Software Process wiki!
 
 # Python Links
 * [PEP 8 - Style Guide for Python](https://www.python.org/dev/peps/pep-0008/)
