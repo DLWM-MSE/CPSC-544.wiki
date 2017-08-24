@@ -1,5 +1,6 @@
 Welcome to the CPSC-544: Advanced Software Process wiki!
-# Github Ground Rules
+
+# GitHub Ground Rules
 
 # Python Links
 * [PEP 8 - Style Guide for Python](https://www.python.org/dev/peps/pep-0008/)
