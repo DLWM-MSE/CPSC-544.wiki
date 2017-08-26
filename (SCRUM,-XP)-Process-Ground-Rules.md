@@ -1,6 +1,3 @@
-# Definitions of "Done"
-
-
 # Process Pipelines Rules and Definitions
 
 ## Product Backlog
@@ -15,6 +12,7 @@
 
 ## Sprint : _Complete_
 
+# Definitions of "Done"
 
 # Sprint Planning
 
@@ -22,7 +20,7 @@
 
 ## Identify all "How to be Done" 
 
-# Daily Alignment
+# Daily DevTeam Alignment
 
 # Sprint Review
 
