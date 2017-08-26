@@ -1,8 +1,8 @@
 Welcome to the CPSC-544: Advanced Software Process wiki!
 
 # GitHub Ground Rules
-1. 
-2.
+1. All communication is done through [Issues](https://github.com/DLWM-MSE/CPSC-544/issues)
+2. 
 3.
 
 # Python Links
