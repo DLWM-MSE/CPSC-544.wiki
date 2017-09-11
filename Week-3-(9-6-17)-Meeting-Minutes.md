@@ -14,3 +14,4 @@
 
 **Goals Until the Next Meeting:**
 1. Continue reading. 
+2. Discuss and outline the requirements for HW1
